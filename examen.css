@@ -1,0 +1,589 @@
+.body {
+    margin: 0;
+    padding: 0;
+    background-color: grey;
+}
+
+.page1 {
+    height: 600px;
+    width: 94%;
+    margin: 0 auto;
+}
+
+.ligne1 {
+    height: 50px;
+    width: 100%;
+    margin: 0 auto;
+    position: fixed;
+    top: 20px;
+    background-color:#7C2D12
+;
+align-items: center;
+}
+
+.logo {
+    height: 50px;
+    width: 50px;
+    float: left;
+    border-radius: 10%;
+}
+
+.logo img {
+    height: 50px;
+    width: 100%;
+    border-radius: 10%;
+}
+
+.menus {
+    height: 50px;
+    width: 60%;
+    float: right;
+    margin: 0 10px;
+}
+
+.menuse {
+    height: 30px;
+    width: 13.5%;
+    float: left;
+    margin: 0 10px;
+    margin-top: 10px;
+}
+.menuse a {
+    text-decoration: none;
+    color: #D97706;
+    float: center;
+    font-weight: 700;
+}
+.menuse a:hover {
+    background-color: #D97706;
+    color: black;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.bannier {
+    height: 400px;
+    width: 90%;
+    background-image: url("OIP (5).webp");
+    border: 2px solid rgb(251, 249, 249);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 20px auto;
+    margin-top: 80px;
+}
+
+.texte {
+    height: 200px;
+    width: 50%;
+    margin: 100px auto;
+}
+
+.titre1 {
+    text-align: center;
+    align-items: center;
+    font-weight: 1000;
+    color: #D97706;
+    font-size: 25px;
+}
+
+.paraghe1 {
+    text-align: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+}
+
+.boutton {
+    text-align: center;
+}
+.button:hover {
+    background-color: #7C2D12;
+    color: #D97706;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.butt a {
+    color: black;
+    text-decoration: none;
+    padding: 1Opx 20px;
+    font-weight: 700;
+
+}
+
+.butt {
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 5px 10px 5px 10px;
+    background-color: #D97706;
+}
+.butt a:hover {
+    color: black;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.presentatiorapide{
+    height: 40px;
+    width: 100%;
+    align-items: center;
+    margin-top: -155px;
+}
+.titredepresntation{
+    height: 20px;
+    width: 30%;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: 700;
+    padding: 5px;
+    color: #D97706;
+    background-color: #7C2D12;
+}
+.titredepresntation h3{
+    font-size: 20px;
+    margin: 0 auto;
+}
+.acceilseul{
+    height: 400px;
+    width: 80%;
+     margin-top: 10px;
+     background-color: #FFF7ED;
+        margin: 20px auto;
+        display: flex;
+        justify-content: space-between;
+}
+.planthiep1{
+    height: 10%;
+    width: 50%;
+     padding: 10px;
+     background-color: #FFF7ED;
+}
+.planthiep1 h3{
+    color: #D97706;
+    font-weight: 700;
+}
+.planthiep2{
+    height: 78%;
+    width: 95%;
+     padding: 10px;
+     background-color: #FFF7ED;
+}
+.misenavant{
+    height: 400px;
+    width: 48%;
+}
+.misenavant img{
+    height: 400px;
+    width: 100%;
+}
+.mescontact {
+    height: 350px;
+    width: 90%;
+    border: 1px solid black;
+    margin: 20px auto;
+    margin-top: 80px;
+    border-radius: 20px;
+    background-color: #FFF7ED;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nomcomplet {
+    height: 40px;
+    width: 30%;
+    color: #D97706;
+    font-weight: 700;
+    text-align: center;
+
+}
+
+.foood {
+    height: 40px;
+    width: 100%;
+    color: #D97706;
+    font-weight: 800;
+    text-align: center;
+
+}
+
+.commentmecontacter {
+    height: 200px;
+    width: 90%;
+    color: #D97706;
+    margin-top: 60px;
+    display: flex;
+    justify-content: espace-between;
+    padding: 10px;
+}
+
+.pourmeconctacter {
+    height: 200px;
+    width: 40%;
+    padding: 5px;
+}
+
+.unebutton {
+    height: 40px;
+    width: 30%;
+    text-align: center;
+    margin-top: 300px;
+}
+
+.noir {
+    color: black;
+    font-size: 16px;
+    margin: 0 auto;
+}
+.titre11 {
+    height: 30px;
+    width: 10%;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: 700;
+    color: #D97706;
+    font-size: 25px;
+    margin-top: 80px;
+    background-color: #FFF7ED;
+    border-radius: 10px;
+}
+.soustitre{
+    margin: 0 auto;
+}
+.menusphoto {
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+    grid-template-columns: repeat(4,1fr);
+     display: grid;
+     gap: 25px;
+    margin: 40px auto;
+}
+
+.lesphotodemenus {
+    width: 90%;
+    background-color: #FFF7ED;
+    border-radius: 10px;
+}  
+.lesphotodemenus:hover{
+    border: 2px solid #D97706;
+}
+.pourcommander{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+.photoettexte img {
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+}  
+.titreimg{
+    color: #D97706;
+    margin: 0 auto;
+}
+.paraimg{
+    font-weight: 500;
+    font-size: 18px;
+}
+.mesgalerie{
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+    grid-template-columns: repeat(3,1fr);
+     display: grid;
+     gap: 25px;
+    margin: 40px auto;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+.presentation {
+    height: 360px;
+    width: 90%;
+    margin: 20px auto;
+    background-color: #FFF7ED;
+    border-radius: 10px;
+}
+.presentation:hover {
+    border: 3px solid #D97706;
+}
+.historique {
+    width: 70%;
+    background-color: #FFF7ED;
+    border-radius: 10px;
+    margin: 20px auto;
+}
+.mesfooter{
+    
+    width: 100%;
+    background-color: #7C2D12;
+    display: flex;
+    margin-top: 10px;
+}
+.deuxfooter1{
+    width: 50%;
+    background-color: #7C2D12;
+    border-radius: 10px;
+    margin: 20px auto;
+}
+.deuxfooter11{
+    width: 80%;
+    background-color: #7C2D12;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.casses3{
+    width: 48%;
+    background-color: #7C2D12;
+    border-radius: 10px;
+    margin: 20px auto;
+}
+.clicezcelien{
+    width: 50%;
+    background-color: #7C2D12;
+    border-radius: 10px;
+    margin: 20px auto;
+    margin-top: 1px;
+}
+.deuxfooter2{
+    width: 50%;
+    background-color: #7C2D12;
+    border-radius: 10px;
+    margin: 20px auto;
+}
+.mesfooter h1{
+    color: #D97706;
+    text-align: center;
+    margin-top: 20px;
+}
+.messoustitres{
+    color: #D97706;
+    text-align: center;
+    margin-top: 20px;
+}
+.messouspara{
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+}
+.findelapartie{
+    
+    margin-top: 10px;
+    width: 100%;
+    height: 30px;
+        margin: 20px auto;
+        text-align: center;
+}
+.jaifini{
+    width: 28%;
+    height: 22px;
+    margin: 20px auto;
+    margin: 0 auto;
+    background-color: #FFF7ED;
+}
+.jaifini p{
+    color: #D97706;
+    text-align: center;
+    font-weight: 700;
+    margin: 0 auto;
+    font-size: 13px;
+}
+@media (max-width: 480px) {
+  .planthiep2 {
+   font-size: 10px;
+   font-weight: 500;
+  }
+}
+@media (max-width: 820px) {
+  .planthiep2 {
+   font-size: 13px;
+   font-weight: 500;
+  }
+}
+@media (max-width: 731px) {
+  .planthiep2 {
+   font-size: 11px;
+   font-weight: 500;
+  }
+}
+@media (max-width: 480px) {
+  .paraghe1 {
+   font-size: 10px;
+   font-weight: 500;
+  }
+}
+@media (max-width: 820px) {
+  .menusphoto {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .menusphoto {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+@media (max-width: 820px) {
+  .mesgalerie {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .mesgalerie {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+@media (max-width: 820px) {
+  .mesfooter {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+}
+@media (max-width: 480px){
+    .paraghe1 {
+    font-size: 13px;
+    }
+}
+@media (max-width: 414px) {
+    .titredepresntation h3{
+        font-size: 10px;
+        font-weight: 300;
+    }
+}
+
+@media (max-width: 414px) {
+    .titredepresntation h3{
+        font-size: 13px;
+    }
+}
+@media (max-width: 820px) {
+    .titredepresntation h3{
+        font-size: 15px;
+    }
+}
+
+  .content {
+            border: 1px solid black;
+            width: 30%;
+            height: 600px;
+            margin: auto;
+            border-radius: 10px;
+            padding: 30px;
+            background-color:#7C2D12;
+            margin-top: 10px;
+
+        }
+
+        .logo {
+            display: flex;
+
+        }
+
+        .icon {
+            width: 10%;
+            height: 40px;
+            border-radius: 9px;
+            justify-content: space-around;
+            background-color: rgb(235, 95, 2);
+
+        }
+
+        .icon img {
+            height: 40px;
+            width: 100%;
+            color: rgb(235, 95, 2);
+            ;
+        }
+
+        .lo1 {
+            margin-left: 15px;
+            margin-top: 10px;
+            font-size: 20px;
+
+        }
+
+        .ecr h3 {
+            font-size: 25px;
+        }
+
+        .name {
+
+            justify-content: space-between;
+            align-content: center;
+            margin-top: 15%;
+
+        }
+
+        .name1 {
+            padding: 10px;
+            justify-content: space-around;
+        }
+
+        .name1 input {
+            width: 95%;
+            height: 50px;
+            border-radius: 10px;
+        }
+
+        .name2 {
+            padding: 10px;
+        }
+
+        .name2 input {
+            width: 95%;
+            height: 50px;
+            border-radius: 10px;
+        }
+
+        .name2 p {
+            margin-left: 200px;
+            font-family: roboto;
+            font-size: 12px;
+            color: rgb(235, 95, 2);
+        }
+
+        .ch {
+            margin-top: 20px;
+        }
+
+        .btn1 {
+            color: white;
+        }
+
+        .btn1 button {
+            width: 90%;
+            height: 50px;
+            margin-top: 20px;
+            border-radius: 10px;
+            margin-left: 8px;
+            background-color: rgb(235, 95, 2);
+            color: white;
+            font-family: roboto;
+            font-weight: 500;
+            font-size: 15px;
+        }
+        .btn2 button {
+            width: 90%;
+            height: 50px;
+            border-radius: 10px;
+            margin-left: 8px;
+            font-family: roboto;
+            font-weight: 500;
+            font-size: 15px;
+        }
+
+        .btn2 img {
+            height: 45px;
+            margin: 0 auto;
+        }
+
+        .btn2 p {
+            margin: 0 auto;
+        }
